@@ -1,0 +1,54 @@
+ 
+
+getpendingorder for employeeManager -- 		//get all both (bookingstatus,cofirmstatus) pending booking
+http://13.235.33.222:5000/api/emp/confirmPendingOrderCount -- get		
+
+
+confirm booking by employeemanager --		//bookingStatus changed from pending to confirm
+http://13.235.33.222:5000/api/emp/confirmBookingByManager -- put
+{
+    "bookingId":"491a68d8-eab0-4f5c-8bd0-23c8907d3c1d"				
+}							
+
+http://13.235.33.222:5000/api/emp/getAllPendingBooking				//get pending-confirmstatus for vendor
+
+
+confirm by vendor and assigned driver --					//confirmStatus changed from pending to confirm
+http://13.235.33.222:5000/api/vendor/confirmbooking  -- patch
+{
+    "bookingId":"491a68d8-eab0-4f5c-8bd0-23c8907d3c1d",
+    "driverId":"2a653afb-0c64-483b-90a0-4fb0a2e974ad"				
+}
+
+
+
+
+1. http://13.235.33.222:5000/api/driver/getVehiForDriver  - get (sc 10)
+{
+    "driverId":"2a653afb-0c64-483b-90a0-4fb0a2e974ad"
+}
+
+2. http://13.235.33.222:5000/api/driver/getBookingByVehicleAndDriver  - get (sc 9)
+{
+	"driverId":"2a653afb-0c64-483b-90a0-4fb0a2e974ad",
+    "vehicleId":"3648bcab-cbbc-4a7f-af4b-1f715147c627"
+}
+
+3.
+http://13.235.33.222:5000/api/driver/acceptBooking  -- put  (sc11)
+{
+    "bookingId":"491a68d8-eab0-4f5c-8bd0-23c8907d3c1d",
+    "driverId":"2a653afb-0c64-483b-90a0-4fb0a2e974ad"
+}
+
+4.
+http://13.235.33.222:5000/api/driver/startBooking  -- put  (sc12)
+{
+    "bookingId":"491a68d8-eab0-4f5c-8bd0-23c8907d3c1d",
+    "driverId":"2a653afb-0c64-483b-90a0-4fb0a2e974ad"
+}
+
+http://localhost:5000/api/driver/startBooking
+
+ "bookingId": "98a15563-f940-4297-a273-2f8d82ff960a", "vehicleId": "3648bcab-cbbc-4a7f-af4b-1f715147c627",
+            "driverId": "2a653afb-0c64-483b-90a0-4fb0a2e974ad",

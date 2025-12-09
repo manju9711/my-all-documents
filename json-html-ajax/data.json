@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Pradeep",
+    "course": "React JS",
+    "email": "pradeep@example.com"
+  },
+  {
+    "name": "Manju",  
+    "course": "Node JS",
+    "email": "Manju@example.com"
+  }
+]

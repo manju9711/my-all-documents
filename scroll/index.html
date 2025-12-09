@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Nibras Consulting – Full-Stack IT Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css"/>
+  <meta name="theme-color" content="#ffffff"/>
+</head>
+<body>
+
+<!-- ===== Header (sticky) ===== -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a class="brand" href="#home">
+      <span class="brand-mark"></span>
+      <span class="brand-name">Nibras <b>Consulting</b></span>
+    </a>
+
+    <nav class="nav">
+      <a href="#solutions">Solutions</a>
+      <a href="#services">Services</a>
+      <a href="#cases">Case Studies</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+
+    <a class="btn btn-primary" href="#contact">Schedule a Demo</a>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="rings"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <div class="badge">From Code to Clicks</div>
+      <h1>End-to-End Full-Stack <span class="accent">IT Solutions</span></h1>
+      <p class="lead">We design, build and scale web, mobile, and cloud apps that grow with your business.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#solutions">Get Started</a>
+        <a class="btn btn-ghost" href="#cases">See our work</a>
+      </div>
+    </div>
+
+    <!-- Hero visual -->
+    <div class="hero-right" data-tilt>
+      <div class="float-card fc1"></div>
+      <div class="float-card fc2"></div>
+      <div class="float-card fc3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Solutions (scroll-zoom cards) ===== -->
+<section id="solutions" class="section">
+  <div class="container section-head">
+    <h2>What we deliver</h2>
+    <p class="muted">Scroll — ஒவ்வொரு கார்டும் zoom-in/zoom-out ஆகும்.</p>
+  </div>
+
+  <div class="container stack" id="stackCards">
+    <!-- Card 1 -->
+    <article class="stack-card is-first">
+      <div class="stack-grid">
+        <div>
+          <div class="icon"></div>
+          <h3>Web & Mobile Development</h3>
+          <p class="muted">Next.js / React, PHP/Laravel, Flutter — pixel-perfect UI + scalable APIs.</p>
+          <ul class="chips">
+            <li>PWA</li><li>Auth</li><li>Payments</li><li>SEO</li>
+          </ul>
+        </div>
+        <div class="mock m-blue"></div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="stack-card">
+      <div class="stack-grid">
+        <div>
+          <div class="icon"></div>
+          <h3>Cloud & DevOps</h3>
+          <p class="muted">AWS, Docker, CI/CD, Serverless — fast deployments, cost-optimized infra.</p>
+          <ul class="chips">
+            <li>EC2 & RDS</li><li>Lambda</li><li>CDN</li><li>Monitoring</li>
+          </ul>
+        </div>
+        <div class="mock m-indigo"></div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="stack-card">
+      <div class="stack-grid">
+        <div>
+          <div class="icon"></div>
+          <h3>Data & AI</h3>
+          <p class="muted">Dashboards, forecasting, and LLM integrations to unlock insights.</p>
+          <ul class="chips">
+            <li>ETL</li><li>BI</li><li>ML</li><li>MLOps</li>
+          </ul>
+        </div>
+        <div class="mock m-cyan"></div>
+      </div>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="stack-card is-last">
+      <div class="stack-grid">
+        <div>
+          <div class="icon"></div>
+          <h3>Security & AMC</h3>
+          <p class="muted">OWASP/VAPT fixes, IAM hardening, disaster recovery and SLAs.</p>
+          <ul class="chips">
+            <li>WAF</li><li>SSO</li><li>Backups</li><li>24×7</li>
+          </ul>
+        </div>
+        <div class="mock m-sky"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== Services Grid ===== -->
+<section id="services" class="section soft">
+  <div class="container section-head">
+    <h2>Services</h2>
+    <p class="muted">Everything you need from discovery to growth.</p>
+  </div>
+
+  <div class="container service-grid">
+    <div class="tile reveal">
+      <h4>Consulting</h4><p>Discovery → Strategy → Roadmap</p>
+    </div>
+    <div class="tile reveal">
+      <h4>Implementation</h4><p>Agile sprints with CI/CD</p>
+    </div>
+    <div class="tile reveal">
+      <h4>Growth</h4><p>SEO + Analytics + CRO</p>
+    </div>
+    <div class="tile reveal">
+      <h4>Support</h4><p>SLAs, monitoring & training</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Case Studies ===== -->
+<section id="cases" class="section">
+  <div class="container section-head">
+    <h2>Case Studies</h2>
+    <p class="muted">A quick peek at what we shipped.</p>
+  </div>
+  <div class="container cases">
+    <article class="case reveal"><div class="case-thumb t1"></div><h6>Fleet Tracking Portal</h6></article>
+    <article class="case reveal"><div class="case-thumb t2"></div><h6>E-commerce Revamp</h6></article>
+    <article class="case reveal"><div class="case-thumb t3"></div><h6>Travel Booking App</h6></article>
+  </div>
+</section>
+
+<!-- ===== Stats + CTA ===== -->
+<section class="cta">
+  <div class="container cta-inner">
+    <div class="stats">
+      <div><b>500+</b><span>Projects</span></div>
+      <div><b>150+</b><span>Clients</span></div>
+      <div><b>100+</b><span>Members</span></div>
+      <div><b>10+</b><span>Partners</span></div>
+    </div>
+    <div class="cta-action">
+      <h3>Ready to build something amazing?</h3>
+      <a class="btn btn-primary" href="#contact">Talk to us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="section">
+  <div class="container section-head">
+    <h2>FAQs</h2>
+  </div>
+  <div class="container faq">
+    <details class="reveal"><summary>What stacks do you use?</summary>
+      <p>React/Next.js, Node, PHP/Laravel, Flutter, Postgres/MySQL, AWS.</p>
+    </details>
+    <details class="reveal"><summary>How fast can you launch an MVP?</summary>
+      <p>Typically 4–8 weeks depending on scope & integrations.</p>
+    </details>
+    <details class="reveal"><summary>Do you provide support/AMC?</summary>
+      <p>Yes. 24×7 monitoring, SLAs, release management & training.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="section">
+  <div class="container contact">
+    <h2>Get Latest Updates</h2>
+    <form class="subscribe">
+      <input type="email" placeholder="your@email.com" class="input"/>
+      <button class="btn btn-primary" type="button">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container foot-inner">
+    <div>© <span id="y"></span> Nibras Consulting • From Code to Clicks</div>
+    <div class="social">
+      <a href="#" aria-label="WhatsApp">WA</a>
+      <a href="#" aria-label="LinkedIn">IN</a>
+      <a href="#" aria-label="GitHub">GH</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

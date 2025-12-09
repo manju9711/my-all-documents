@@ -1,0 +1,32 @@
+React Hooks 
+useEffect:
+The code(within useEffect) will be called whenever the page is reloaded or state is updated.
+Code:
+useEffect(()=>{
+//code….
+},[dependency array])
+useState:
+It is temporary storage for the values.
+By using this,we can assign and update state.
+The state can be assigned as string,number,array or any.
+
+Code:
+const[name,setName]=useState(“”);//string
+const[age,setAge]=useState(0);//number
+const[users,setUsers]=useState([]);//array
+const[details,setDetails]=useState();//any
+
+useLocation:
+It is used to find the path,from where the component is called or redirected.
+We can pass any states or values as props and get using useLocation.
+
+Code:
+const{state}=useLocation;
+the state has the props which are passed from previous component.
+useNavigate:
+It is used to redirect the window from one component to another component by passing the 
+route path of that component.
+For using this ,each component should have individual paths.
+Code:
+const {navigate}=useNavigate();
+navigate(‘/path’);

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NIBRAS – From Code to Clicks</title>
+<style>
+:root {
+  --brand-1: #1f8cff;
+  --brand-2: #00d2ff;
+  --ink: #0b1a2b;
+  --muted: #4a5b70;
+  --bg-1: #f7fbff;
+  --bg-2: #fff;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+  background: radial-gradient(1100px 500px at 8% -5%, rgba(0,140,255,.10), transparent 60%),radial-gradient(900px 520px at 92% 0, rgba(0,210,255,.10),transparent 60%),linear-gradient(135deg, var(--bg-1) 0,var(--bg-2)100%);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+.hero {
+  position:relative; 
+  background-image: url('images/hero-section/hero-image.png'); background-size: cover;
+  padding: 110px 48px 0 72px;
+  color:#fff;
+  isolation: isolate;
+}
+.hero:before {
+  content: '';
+  position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg,rgba(6,21,36,0.80),rgba(6,21,36,0.65)40%,rgba(6,21,36,0.7));
+  mix-blend-mode: multiply;
+}
+.hero h1 span {
+  display:inline-block;
+  opacity:0;
+  transform: translateY(-28px) scale(.94);
+  animation: heroLetters 1.2s cubic-bezier(.61,.01,.81,.98) forwards;
+}
+.hero h1 span.letter-1 { animation-delay: .02s;}
+.hero h1 span.letter-2 { animation-delay: .08s;}
+.hero h1 span.letter-3 { animation-delay: .16s;}
+.hero h1 span.letter-4 { animation-delay: .23s;}
+.hero h1 span.letter-5 { animation-delay: .30s;}
+.hero h1 span.letter-6 { animation-delay: .37s;}
+.hero h1 span.letter-7 { animation-delay: .44s;}
+.hero h1 span.letter-8 { animation-delay: .51s;}
+.hero h1 span.letter-9 { animation-delay: .58s;}
+@keyframes heroLetters {
+  60%{opacity:.7;transform:translateY(11px) scale(1.08);}
+  100%{opacity:1;transform:none;}
+}
+.btn-primary {
+  background: linear-gradient(90deg,var(--brand-1),var(--brand-2));
+  color: #fff; border: none; border-radius:999px; font-weight:700;
+  padding:14px 32px; letter-spacing:.12em; cursor:pointer;
+  box-shadow: 0 10px 28px rgba(31,140,255,.18);
+  overflow: hidden; position:relative; font-size:16px;
+  transition: transform .22s, filter .26s;
+}
+.btn-primary:hover {
+  filter: saturate(115%) brightness(1.07);
+  transform: translateY(-3px) scale(1.04);
+}
+.btn-primary::after {
+  content: '';
+  position:absolute; inset:0; z-index:1;
+  background: linear-gradient(120deg,rgba(255,255,255,.28)10%,transparent,rgba(0,210,255,.15)95%);
+  opacity: 0; transition:opacity 0.35s;
+}
+.btn-primary:hover::after { opacity:.8; }
+.section-title {
+  text-align:center; font-size:34px;
+  margin-bottom:10px;
+  background:linear-gradient(90deg,var(--brand-1),var(--brand-2));
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+  position:relative;
+  opacity:0; transform: translateY(22px);
+  transition:all .8s cubic-bezier(.66,0,.18,1);
+}
+.section-title.show {
+  opacity:1; transform: none;
+}
+.section-title::after {
+  content:'';
+  display:block; height:3px; width:90px; margin:12px auto 0; border-radius:2px;
+  background:linear-gradient(90deg,var(--brand-1),var(--brand-2));
+  box-shadow:0 6px 18px rgba(31,140,255,.26);
+  opacity: 0; transform:scaleX(0); transition:all .7s;
+}
+.section-title.show::after {
+  opacity:1; transform:scaleX(1);
+}
+.reel-card {
+  background:#fff; color:var(--ink);
+  border-radius:22px; box-shadow:0 10px 46px rgba(10,35,65,.12);
+  transition: transform .28s cubic-bezier(.14,.79,.36,1.21),box-shadow .24s;
+  will-change: transform;
+}
+.reel-card:hover {
+  transform:perspective(900px) rotateX(5deg) rotateY(-2deg) scale(1.03);
+  box-shadow:0 20px 68px rgba(30,115,205,.15);
+}
+.testimonial-card {
+  background:#fff; border-radius:18px; border:1px solid #e5efff;
+  box-shadow:0 8px 32px rgba(21,36,54,.11),0 2px 8px rgba(0,0,0,.01);
+  opacity:0; transform:scale(.95) translateY(32px);
+  transition: all .7s cubic-bezier(.54,0,.24,1.11);
+}
+.testimonial-card.show {
+  opacity:1; transform:none;
+}
+@keyframes blobMove { 0%,100%{transform:scale(1) translateY(0);}
+  55%{transform:scale(1.18,.97) translateY(12px);}
+  70%{transform:scale(.92,1.14) translateY(-18px);}
+}
+.svg-blob {
+  position:absolute; z-index:0; pointer-events:none;filter: blur(1.7px);
+  opacity:.19; animation: blobMove 22s infinite alternate;
+}
+.svg-blob.blob1{top:-110px;right:8vw;width:260px;}
+.svg-blob.blob2{left:-140px;bottom:-60px;width:210px;animation-delay:9s;}
+::-webkit-scrollbar {width:8px; background:#f2f7ff;}
+::-webkit-scrollbar-thumb {background:#dbe8fb; border-radius:8px;}
+</style>
+</head>
+<body>
+
+<!-- Decorative Blobs -->
+<svg class="svg-blob blob1" viewBox="0 0 600 600"><path fill="#1f8cff" d="M...Z"/></svg>
+<svg class="svg-blob blob2" viewBox="0 0 600 600"><path fill="#00d2ff" d="M...Z"/></svg>
+
+<header class="hero" id="home" data-parallax>
+  <div class="container hero-grid">
+    <div class="hero-left reveal">
+      <div class="eyebrow">From Code to Clicks.</div>
+      <h1 id="hero-title">
+        <!-- Letters will be split by JS -->
+        We Take Your Business<br>to the World!
+      </h1>
+      <p class="lead">Turn strategy into revenue with a single team that can design, build, and grow your brand.</p>
+      <ul class="points">
+        <li>Client retention built on measurable results.</li>
+        <li>20 years combined expertise across industries.</li>
+        <li>Marketing ranked by outcomes, not vanity metrics.</li>
+        <li>ROI-driven campaigns turning clicks into real growth.</li>
+      </ul>
+      <div class="hero-actions">
+        <a href="#consultation" class="btn-primary shimmer">Get Free Consultation</a>
+        <button class="btn-secondary">View Our Work</button>
+      </div>
+    </div>
+    <aside class="hero-right reveal">
+      <div class="h-badge tilt">Performance-First Builds</div>
+      <div class="h-badge tilt">Security Best Practices</div>
+      <div class="h-badge tilt">SEO Analytics Included</div>
+    </aside>
+  </div>
+</header>
+
+<!-- Section Example -->
+<section class="section" id="services">
+  <h2 class="section-title">Our Core Services</h2>
+  <!-- ...cards as earlier... -->
+</section>
+
+<section class="testimonials" id="clients">
+  <div class="container">
+    <h2 class="section-title">Happy Clients Make Everything Click</h2>
+    <div class="testimonials-grid">
+      <article class="testimonial-card">...</article>
+      <article class="testimonial-card">...</article>
+    </div>
+  </div>
+</section>
+
+<!-- JS Animations -->
+<script>
+function splitHeroTitle() {
+  const el = document.getElementById('hero-title');
+  const txt = el.textContent.trim();
+  el.innerHTML = '';
+  let i = 1;
+  for (let c of txt) {
+    if (c === ' ') { el.innerHTML += ' '; continue;}
+    el.innerHTML += `<span class="letter-${i}">${c}</span>`;
+    i++;
+  }
+}
+window.addEventListener('DOMContentLoaded',() => {
+  splitHeroTitle();
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target);}
+    })
+  },{threshold:.13});
+  document.querySelectorAll('.reveal,.section-title,.testimonial-card').forEach(el=>io.observe(el));
+  // Card tilt for .reel-card
+  document.querySelectorAll('.reel-card').forEach(card=>{
+    card.addEventListener('mousemove',e=>{
+      const {width, height, left, top} = card.getBoundingClientRect();
+      const x = (e.clientX-left)/width-.5, y=(e.clientY-top)/height-.5;
+      card.style.transform = `rotateX(${-y*8}deg) rotateY(${x*11}deg) scale(1.04)`;
+    });
+    card.addEventListener('mouseleave',()=>card.style.transform='');
+  });
+});
+</script>
+</body>
+</html>

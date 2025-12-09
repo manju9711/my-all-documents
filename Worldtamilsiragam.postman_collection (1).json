@@ -1,0 +1,2514 @@
+{
+	"info": {
+		"_postman_id": "32e5bbc7-0b2b-4f6d-a799-844370a4d557",
+		"name": "Worldtamilsiragam",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24458627"
+	},
+	"item": [
+		{
+			"name": "vision",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/vision/vision/666433b6c09366ffccdac519",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/vision/vision/666727d26335d56609362b40",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"vision",
+								"vision",
+								"666727d26335d56609362b40"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/vision/vision/666435b4c09366ffccdac52a?lang=TA",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/vision/vision/666435b4c09366ffccdac52a?lang=EN",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"vision",
+								"vision",
+								"666435b4c09366ffccdac52a"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "EN"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/vision/vision",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Aid in the promotion of education",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "கல்வி உயர்வுக்கு உதவுதல்..",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Tamil books that have come up to date and will be published in the future, starting with Olaichuvadi Pottagam, weekly and Monday newspapers, and today's paper book, Oli, Uhura Filas",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் தோன்றிய காலந்தொட்டு இன்றுவரை வந்துள்ள, இனி எதிர் காலத்தில் வெளிவர இருக்கும் தமிழ் நூல்கள், வார, திங்கள் இதழ்களையும் ஒலைச்சுவடிப் பொத்தகம் முதற்கொண்டு இன்றைய தாள் புத்தகம், ஒலி, ஒளி இழைகள்",
+									"type": "text"
+								},
+								{
+									"key": "imageTitle_en",
+									"value": "3rd Tamil Festival of the Assembly",
+									"type": "text"
+								},
+								{
+									"key": "imageTitle_ta",
+									"value": "பேரவையின் 3வது தமிழ் விழா!",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/HP840G6/Downloads/Images/vision.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "false",
+									"type": "text"
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/vision/vision/66658bdfb2105d844b9a59ab?lang=EN",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"vision",
+								"vision",
+								"66658bdfb2105d844b9a59ab"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "EN"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/vision/vision",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Conducting Tamil research meetings with Tamil scholars",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "தமிழறிஞர்களைக் கொண்டு தமிழாய்வுக் கூட்டங்கள் நடத்துதல்",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Bringing together not only Tamil books but also other language books about Tamil and about Tamils",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் நூல்களை மட்டுமின்றி தமிழைப் பற்றி, தமிழரைப் பற்றி, வெளிவந்துள்ள பிறமொழி நூல்களையும் ஒன்று திரட்டுதல்",
+									"type": "text"
+								},
+								{
+									"key": "imageTitle_en",
+									"value": "3rd Tamil Festival of the Assembly",
+									"type": "text"
+								},
+								{
+									"key": "imageTitle_ta",
+									"value": "பேரவையின் 3வது தமிழ் விழா",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/HP840G6/Downloads/Images/vision.jpeg"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/vision/vision",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"vision",
+								"vision"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/vision/vision?lang=TA",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/vision/vision",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"vision",
+								"vision"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/vision/cms",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/vision/cms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"vision",
+								"cms"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "multilingual",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/items",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/items?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"items"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/items",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name_en\": \"Example Name!!\",\r\n  \"description_en\": \"Example Description!!\",\r\n  \"name_ta\": \"உதாரணம் பெயர்!!\",\r\n  \"description_ta\": \"உதாரணம் விளக்கம்!!\",\r\n  \"lang\": \"EN\" \r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/items",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"items"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/items/665ebd67eb44b7791238eaaf",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/items/1?lang=EN",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"items",
+								"1"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "EN"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/items/665ebd67eb44b7791238eaaf",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name_en\": \"Updated Item in English!..\",\r\n  \"description_en\": \"This is an updated description in English!..\",\r\n  \"name_ta\": \"புதுப்பிக்கப்பட்ட பொருள் தமிழ்!\",\r\n  \"description_ta\": \"இது தமிழில் புதுப்பிக்கப்பட்ட விளக்கம்!\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/items/2?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"items",
+								"2"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/items/665ebec9b4a32883cef84734",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/items/3?lang=EN",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"items",
+								"3"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "EN"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "news",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/news/news?lang=TA",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/news/news",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"news",
+								"news"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/news/news",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Tamils ​​and Tamils ​​performing arts",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "தமிழர்களும், தமிழர்களின் கலை நிகழ்ச்சிகளும்",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "A game of pretending to wear a saddle and ride on it",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழர் பண்பாட்டில் கலை நிகழ்ச்சிகளுக்கு முக்கிய இடமுண்டு. இவர்களின் வாழ்க்கை முறையை, ஆன்மீகத்தை, சமூகத்தை, உணர்வுகளை அனைத்து துறைகளிலும் கலை நிகழ்ச்சிகள் பிரதிபலிக்கின்றன. தமிழர்களின் கலை நிகழ்ச்சிகள் பலவகைப்படும், அவற்றில் சில: நாடகக் கலைகள்: தெருக்கூத்து: தமிழ் நாட்டின் பாரம்பரிய நாடகமாகத் திகழ்கின்றது. இது கிராமங்களில் பிரபலமான கலை. திருக்கூத்தில் பெருமாள், சிவன் போன்ற தெய்வங்களின் கதைகள் நாடகமாக அரங்கேறும். வில்லுப்பாட்டு: வில்லின் நாணயத்தை அடித்து பாட்டு பாடுவது. இது தொன்மையான கலை வடிவமாகும். இசைக் கலைகள்: கரகாட்டம்: கரகம்பூண்டிகாரர்கள் கரகம் சுமந்து தெய்வத்தை போற்றும் நிகழ்ச்சி. பாறிபாட்டுகள்: கோவில் விழாக்களில், கிராம திருவிழாக்களில் நடைபெறும் இசை நிகழ்ச்சி. நடனக் கலைகள்: பரதநாட்டியம்: தமிழ்நாட்டின் பரம்பரை நடனக் கலை. இது பாரம்பரிய பூஜைகளிலும், விழாக்களிலும் நடனம் ஆடப்படும். கூத்துக் கலைகள்: கிராமங்களில் பரவலாக நடைபெறும் கூத்து வகைகள், இவை பொதுவாக கிராம நிகழ்ச்சிகளின் போது அரங்கேறும். குதிரைக் கூடு அணிந்து அதன் மேல் சவாரி செய்வது போல் பாசாங்கு செய்து ஆடப்படும் ஆட்டம்: இந்த பாரம்பரிய நடனம், தமிழர்களின் கலை நிகழ்ச்சிகளில் முக்கியமான ஒன்று. குதிரைக் கூடு அணிந்து ஆடும் நடனம் தமிழ்நாட்டின் பல பகுதிகளில் பிரபலமாக உள்ளது.",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": []
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/news/news",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"news",
+								"news"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/news/news/66658de8009e08bf3d5a3df3?lang=EN",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/news/news/3",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"news",
+								"news",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/news/news/66658de8009e08bf3d5a3df3?lang=TA",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Publication of Tamil books",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "தமிழ் நூல்களை பதிப்பித்தல்",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Tamil books, weeklies and Monday magazines which have come up to date and which will be published in the future.",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் தோன்றிய காலந்தொட்டு இன்றுவரை வந்துள்ள, இனி எதிர் காலத்தில் வெளிவர இருக்கும் தமிழ் நூல்கள், வார, திங்கள் இதழ்களையும்",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/news/news/6",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"news",
+								"news",
+								"6"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/news/news/66658e8d9e6994afd7579000?lang=TA",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/news/news/2?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"news",
+								"news",
+								"2"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/news/cms",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/news/cms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"news",
+								"cms"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "festival",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/festival/festival",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "World Tamil Flag - Opening Ceremony",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "உலகத் தமிழ்ச் சிறகம் - தொடக்க விழா",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Bringing together not only Tamil books but also other language books about Tamil and about Tamils",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் நூல்களை மட்டுமின்றி தமிழைப் பற்றி, தமிழரைப் பற்றி, வெளிவந்துள்ள பிறமொழி நூல்களையும் ஒன்று திரட்டுதல்",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/HP840G6/Downloads/Images/kamban kalagam.jpeg"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "video",
+									"type": "file",
+									"src": "/C:/Users/HP840G6/Downloads/History of Tamil Nadu.mp4"
+								},
+								{
+									"key": "date_en",
+									"value": "May 2024",
+									"type": "text"
+								},
+								{
+									"key": "date_ta",
+									"value": "மே 2024",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://node207928-dbserver1.in1.cobracloudservers.com/api/festival/festival",
+							"protocol": "http",
+							"host": [
+								"node207928-dbserver1",
+								"in1",
+								"cobracloudservers",
+								"com"
+							],
+							"path": [
+								"api",
+								"festival",
+								"festival"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/festival/festival/666593fd35ffb4f716682566?lang=EN",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/festival/festival/66a92205a1acbbc9ad731c8f?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"festival",
+								"festival",
+								"66a92205a1acbbc9ad731c8f"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/festival/festival/666593fd35ffb4f716682566?lang=TA",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "World Tamil Flag - Opening Ceremony",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "உலகத் தமிழ்ச் சிறகம் - தொடக்க விழா",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Bringing together not only Tamil books but also other language books about Tamil and about Tamils",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் நூல்களை மட்டுமின்றி தமிழைப் பற்றி, தமிழரைப் பற்றி, வெளிவந்துள்ள பிறமொழி நூல்களையும் ஒன்று திரட்டுதல்",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/HP840G6/Downloads/Images/kamban kalagam.jpeg"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "gallery_images",
+									"type": "file",
+									"src": [
+										"/C:/Users/HP840G6/Downloads/Images/award.jpeg",
+										"/C:/Users/HP840G6/Downloads/Images/wts_madurai.jpeg",
+										"/C:/Users/HP840G6/Downloads/Images/kamban_in_france.jpeg"
+									]
+								},
+								{
+									"key": "heading_en",
+									"value": "Chief",
+									"type": "text"
+								},
+								{
+									"key": "heading_ta",
+									"value": "தலைமை",
+									"type": "text"
+								},
+								{
+									"key": "subHeading_en",
+									"value": "Dear all! You are addicted to alcohol! Hello!",
+									"type": "text"
+								},
+								{
+									"key": "subHeading_ta",
+									"value": "அன்புடையீர்! அருந்தமிழ் பற்றுடையீர்! வணக்கம்!",
+									"type": "text"
+								},
+								{
+									"key": "specialChairman_en",
+									"value": "Special Chairman",
+									"type": "text"
+								},
+								{
+									"key": "specialChairman_ta",
+									"value": "சிறப்பு தலைவர்",
+									"type": "text"
+								},
+								{
+									"key": "specialChairmanName_en",
+									"value": "Honorable Cha. Jagadratsakan MB",
+									"type": "text"
+								},
+								{
+									"key": "specialChairmanName_ta",
+									"value": "மாண்புமிகு சா. ஜெகத்ரட்சகன் எம்பி",
+									"type": "text"
+								},
+								{
+									"key": "minister_en",
+									"value": "Former Union Minister",
+									"type": "text"
+								},
+								{
+									"key": "minister_ta",
+									"value": "முன்னாள் மத்திய அமைச்சர்",
+									"type": "text"
+								},
+								{
+									"key": "chairman_en",
+									"value": "Chairman",
+									"type": "text"
+								},
+								{
+									"key": "chairman_ta",
+									"value": "தலைவர்",
+									"type": "text"
+								},
+								{
+									"key": "chairmanName_en",
+									"value": "Patarasar K. Bharathidasan France",
+									"type": "text"
+								},
+								{
+									"key": "chairmanName_ta",
+									"value": "பாட்டரசர் கி. பாரதிதாசன் பிரான்சு",
+									"type": "text"
+								},
+								{
+									"key": "generalSecretary_en",
+									"value": "General Secretary",
+									"type": "text"
+								},
+								{
+									"key": "generalSecretary_ta",
+									"value": "பொதுச் செயலாளர்",
+									"type": "text"
+								},
+								{
+									"key": "generalSecretaryName_en",
+									"value": "Dr. M. Ponnusamy America",
+									"type": "text"
+								},
+								{
+									"key": "generalSecretaryName_ta",
+									"value": "முனைவர் ம. பொன்னுசாமி அமெரிக்கா!",
+									"type": "text"
+								},
+								{
+									"key": "video",
+									"type": "file",
+									"src": "/C:/Users/HP840G6/Downloads/History of Tamil Nadu.mp4"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/festival/festival/66aa164d6d31ff270395319f?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"festival",
+								"festival",
+								"66aa164d6d31ff270395319f"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/festival/festival/6665960809253c9771c4bb61?lang=TA",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/festival/festival/66672f7155af0280492cef8c?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"festival",
+								"festival",
+								"66672f7155af0280492cef8c"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/festival/cms",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/festival/cms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"festival",
+								"cms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://node207928-dbserver1.in1.cobracloudservers.com/api/festival/festival",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://node207928-dbserver1.in1.cobracloudservers.com/api/festival/festival",
+							"protocol": "http",
+							"host": [
+								"node207928-dbserver1",
+								"in1",
+								"cobracloudservers",
+								"com"
+							],
+							"path": [
+								"api",
+								"festival",
+								"festival"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "contactform",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/contact/contacts",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/contact/contacts",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"contact",
+								"contacts"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/contact/contacts",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"John Doe\",\r\n  \"email\": \"john@example.com\",\r\n  \"mobile\": \"1234567890\",\r\n  \"subject\": \"Inquiry\",\r\n  \"message\": \"I have a question about your services\",\r\n  \"status\": \"New\"\r\n}\r\n\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/contact/contacts",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"contact",
+								"contacts"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/contact/contacts/6667f7daebfd506de212f081",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"John Doe\",\r\n  \"email\": \"john@example.com\",\r\n  \"mobile\": \"1234567890\",\r\n  \"subject\": \"Inquiry\",\r\n  \"message\": \"I have a question about your services\",\r\n  \"status\": \"New\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/contact/contacts/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"contact",
+								"contacts",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "structure",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/structure/structure",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/structure/structure",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"structure",
+								"structure"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/structure/structure",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Leader",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "தலைவர்",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Patriarch K. Bharathidasan, France",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "பாட்டரசர்கி.பாரதிதாசன், பிரான்சு",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153722.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "team_type",
+									"value": "செயற்குழு உறுப்பினர்கள்",
+									"type": "text"
+								},
+								{
+									"key": "contactNo_en",
+									"value": "Contact Number - +33 6 51 57 47 58",
+									"type": "text"
+								},
+								{
+									"key": "contactNo_ta",
+									"value": "தொடர்பு எண் - +33 6 51 57 47 58",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/structure/structure",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"structure",
+								"structure"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/structure/structure/668bbafaae0604678308a7d0",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/structure/structure/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"structure",
+								"structure",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/structure/structure/668bbafaae0604678308a7d0",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Special Chairman",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "சிறப்பு தலைவர்",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Honorable Cha. Jagadratsakan MP Former Union Minister",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "மாண்புமிகு சா. ஜெகத்ரட்சகன் எம்பி முன்னாள் மத்திய அமைச்சர்",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "team_type",
+									"value": "நிர்வாக குழு",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/structure/structure/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"structure",
+								"structure",
+								"1"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": null,
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": null,
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": null,
+									"disabled": true
+								},
+								{
+									"key": "",
+									"value": "false",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/structure/structure/668bc2a9ae0604678308a7d9",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/structure/structure/668bc2a9ae0604678308a7d9",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"structure",
+								"structure",
+								"668bc2a9ae0604678308a7d9"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/structure/cms",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/structure/cms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"structure",
+								"cms"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "user",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/user/register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"janani\",\r\n    \"email\": \"janani@gmail.com\",\r\n    \"password\": \"janani@#123\",\r\n    \"mobile\": \"8820843301\",\r\n    \"role_id\": \"2\"\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/user/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"user",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/user/login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"janani@gmail.com\",\r\n    \"password\": \"janani@#123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/user/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"user",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/user/profile",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NmEwYWFmNWI4OTBhZDUyYjdjZWQyNGIiLCJyb2xlIjoidXNlciIsImlhdCI6MTcyMTgxNjY3NywiZXhwIjoxNzIxODIwMjc3fQ.xCwazQiHHjvwHBvCHI7JgmbjXQQAd4X2kpO220MjhTs",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5000/api/user/profile",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"user",
+								"profile"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/user/user/",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NmEwYWFmNWI4OTBhZDUyYjdjZWQyNGIiLCJyb2xlIjoidXNlciIsImlhdCI6MTcyMTgxNjY3NywiZXhwIjoxNzIxODIwMjc3fQ.xCwazQiHHjvwHBvCHI7JgmbjXQQAd4X2kpO220MjhTs",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5000/api/user/user/",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"user",
+								"user",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/user/user/66a0aaf5b890ad52b7ced24b",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NmEwYWFmNWI4OTBhZDUyYjdjZWQyNGIiLCJyb2xlIjoidXNlciIsImlhdCI6MTcyMTgxNjY3NywiZXhwIjoxNzIxODIwMjc3fQ.xCwazQiHHjvwHBvCHI7JgmbjXQQAd4X2kpO220MjhTs",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5000/api/user/user/66a0aaf5b890ad52b7ced24b",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"user",
+								"user",
+								"66a0aaf5b890ad52b7ced24b"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "role",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/role/66a0e9a39b5b16a095c6da38",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"role_name\": \"user\",\r\n    \"role_code\": 1004\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/role/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"role",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/role",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/role",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"role"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/role",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"role_name\": \"user\",\r\n    \"role_code\": 1003\r\n} ",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/role",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"role"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/role/66a0e9989b5b16a095c6da34",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/role/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"role",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/role/1",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/role/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"role",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "invitation",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/invitation/invitation",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/invitation/invitation?lang=TA",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"invitation",
+								"invitation"
+							],
+							"query": [
+								{
+									"key": "lang",
+									"value": "TA"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/invitation/invitation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "An invitation to the flourishing of love",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "அன்பின் பேரெழுச்சிக்கு அழைப்பு",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Dear people of Tamil Sangh, With our best wishes, we welcome you to the special program of the Tamil Society.",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் சங்கத்தின் அன்பு மக்கள் அனைவரும், எங்கள் அன்பு வாழ்த்துக்களுடன் உங்களை தமிழ்ச் சங்கத்தின் சிறப்பு நிகழ்ச்சிக்கு வரவேற்கிறோம்.",
+									"type": "text"
+								},
+								{
+									"key": "date_en",
+									"value": "24 July 2024",
+									"type": "text"
+								},
+								{
+									"key": "date_ta",
+									"value": "24 ஜூலை 2024",
+									"type": "text"
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png"
+								},
+								{
+									"key": "location_en",
+									"value": "Tamil Sangam Hall",
+									"type": "text"
+								},
+								{
+									"key": "location_ta",
+									"value": "தமிழ் சங்கக் கூடம்",
+									"type": "text"
+								},
+								{
+									"key": "sub_description_en",
+									"value": "We warmly welcome you all!",
+									"type": "text"
+								},
+								{
+									"key": "sub_description_ta",
+									"value": "உங்களை அனைவரையும் அன்புடன் வரவேற்கின்றோம்!",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/invitation/invitation",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"invitation",
+								"invitation"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/invitation/invitation/66a7bcb2055b7280df897dd7",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "An invitation to the flourishing of love",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "அன்பின் பேரெழுச்சிக்கு அழைப்பு",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Dear people of Tamil Sangh, With our best wishes, we welcome you to the special program of the Tamil Society.",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "தமிழ் சங்கத்தின் அன்பு மக்கள் அனைவரும், எங்கள் அன்பு வாழ்த்துக்களுடன் உங்களை தமிழ்ச் சங்கத்தின் சிறப்பு நிகழ்ச்சிக்கு வரவேற்கிறோம்.",
+									"type": "text"
+								},
+								{
+									"key": "date_en",
+									"value": "24 July 2024",
+									"type": "text"
+								},
+								{
+									"key": "date_ta",
+									"value": "24 ஜூலை 2024",
+									"type": "text"
+								},
+								{
+									"key": "time_en",
+									"value": "6:00 PM",
+									"type": "text"
+								},
+								{
+									"key": "time_ta",
+									"value": "மாலை 6:00 மணி",
+									"type": "text"
+								},
+								{
+									"key": "location_en",
+									"value": "Tamil Sangam Hall",
+									"type": "text"
+								},
+								{
+									"key": "location_ta",
+									"value": "தமிழ் சங்கக் கூடம்",
+									"type": "text"
+								},
+								{
+									"key": "sub_description_en",
+									"value": "We warmly welcome you all!",
+									"type": "text"
+								},
+								{
+									"key": "sub_description_ta",
+									"value": "உங்களை அனைவரையும் அன்புடன் வரவேற்கின்றோம்!",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153722.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/invitation/invitation/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"invitation",
+								"invitation",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/invitation/invitation/2",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/invitation/invitation/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"invitation",
+								"invitation",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "publish",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/publish/cms",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/publish/cms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"publish",
+								"cms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/publish/publish",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "World Tamil Flag",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "உலகத் தமிழ்ச் சிறகம்",
+									"type": "text"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153722.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153722.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/publish/publish",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"publish",
+								"publish"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/publish/publish",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/publish/publish",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"publish",
+								"publish"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/publish/publish/66ebb933d16d9332fa869ae0",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "World Tamil Siragam Opening Ceremony Magazine - 2024",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "உலகத் தமிழ்ச் சிறகம் தொடக்க விழா மலர் - 2024 ",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153722.png"
+								},
+								{
+									"key": "file",
+									"type": "file",
+									"src": "/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png"
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/publish/publish/2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"publish",
+								"publish",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/publish/publish/1",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/publish/publish/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"publish",
+								"publish",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/publish/publish/1",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/publish/publish/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"publish",
+								"publish",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "membership",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/member/membershiplogin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"manjuterasha97@gmail.com\",\r\n    \"password\": \"manju@123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/member/membershiplogin",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"membershiplogin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/member/membershipregister",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"fullName\": \"Manju\",\r\n    \"address\": \"Kamarajar street, Tenkasi\",\r\n    \"dateOfBirth\": \"2000-06-05\",\r\n    \"gender\": \"Female\",\r\n    \"phone\": \"6782411260\",\r\n    \"email\": \"manjuterasha97@gmail.com\",\r\n    \"password\": \"manju@123\",\r\n    \"confirmPassword\": \"manju@123\",\r\n    \"membershipType\": \"உறுப்பினர்கள் / Membership\",\r\n    \"additionalInfo\": \"Haiii sir,i want to add Membership in your Tamilsangam.\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/member/membershipregister",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"membershipregister"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/member/membership",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/member/membership",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"membership"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/member/membership/6710f3e3b7c3998e1f722467",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"fullName\": \"Manju\",\r\n    \"address\": \"17-5, Kamarajar street, Tenkasi\",\r\n    \"dateOfBirth\": \"2000-06-05\",\r\n    \"gender\": \"Female\",\r\n    \"phone\": \"6782411260\",\r\n    \"email\": \"manjuterasha97@gmail.com\",\r\n    \"password\": \"manju@123\",\r\n    \"confirmPassword\": \"manju@123\",\r\n    \"membershipType\": \"உறுப்பினர்கள் / Membership\",\r\n    \"additionalInfo\": \"Haiii sir,i want to add Membership in your Tamilsangam.\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/member/membership/6710f3e3b7c3998e1f722467",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"membership",
+								"6710f3e3b7c3998e1f722467"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/member/membership/6712046af04017e0aac290b8",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/member/membership/6712046af04017e0aac290b8",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"membership",
+								"6712046af04017e0aac290b8"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/member/reset-password",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2NzI5ZjZmZmNkYzliMmU5OTg5NjU0NjkiLCJpYXQiOjE3MzEzMDUwMjEsImV4cCI6MTczMTMwODYyMX0.EDo44gle-jsGb7XybnrkKXgS7MgHO-3nkVqGv9Mk6ak\",\r\n  \"newPassword\": \"newpassword@123\",\r\n  \"confirmNewPassword\": \"newpassword@123\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/member/reset-password",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"reset-password"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/member/forgot-password",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"vsneka276@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/member/forgot-password",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"member",
+								"forgot-password"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "tracks",
+			"item": [
+				{
+					"name": "http://localhost:5000/api/tracks/tracks",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/tracks/tracks",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"tracks",
+								"tracks"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/tracks/cms",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/tracks/cms",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"tracks",
+								"cms"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/tracks/tracks",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Tamil classes begin in Medan, Indonesia",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "இந்தோனேசியா, மேடானில் தமிழ் வகுப்புகள் தொடக்கம்",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Tamil classes started in the city of Medan, Indonesia, by the World Tamil Siragam organization continue to be held every week. Books were provided to help the children of expatriate Tamils learn Tamil easily.",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "உலகத் தமிழ்ச் சிறகம் அமைப்பினால் இந்தோனேசியாவின் மேடான் நகரில் தொடங்கப்பட்ட தமிழ் வகுப்புகள் ஒவ்வொரு வாரமும் தொடர்ந்து நடைபெற்று வருகிறது. புலம் பெயர்ந்த தமிழர்களின் குழந்தைகள் தமிழ் எளிதாக கற்பதற்கு புத்தகங்கள் வழங்கப்பட்டன.",
+									"type": "text"
+								},
+								{
+									"key": "date_en",
+									"value": "10/24/2024",
+									"type": "text"
+								},
+								{
+									"key": "date_ta",
+									"value": "10/24/2024",
+									"type": "text"
+								},
+								{
+									"key": "gallery_images",
+									"type": "file",
+									"src": [
+										"/C:/Users/PCS/Downloads/7346134-uhd_2880_2160_25fps.mp4",
+										"/C:/Users/PCS/Downloads/1196530-hd_1920_1080_30fps.mp4",
+										"/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png",
+										"/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153722.png"
+									]
+								},
+								{
+									"key": "isDisabled",
+									"value": "true",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/tracks/tracks",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"tracks",
+								"tracks"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/tracks/tracks/6719e5ba9efefb3036e66f95",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "title_en",
+									"value": "Tamil classes begin in Medan, Indonesia!",
+									"type": "text"
+								},
+								{
+									"key": "title_ta",
+									"value": "இந்தோனேசியா, மேடானில் தமிழ் வகுப்புகள் தொடக்கம்!",
+									"type": "text"
+								},
+								{
+									"key": "description_en",
+									"value": "Tamil classes started in the city of Medan, Indonesia, by the World Tamil Siragam organization continue to be held every week. Books were provided to help the children of expatriate Tamils learn Tamil easily.",
+									"type": "text"
+								},
+								{
+									"key": "description_ta",
+									"value": "உலகத் தமிழ்ச் சிறகம் அமைப்பினால் இந்தோனேசியாவின் மேடான் நகரில் தொடங்கப்பட்ட தமிழ் வகுப்புகள் ஒவ்வொரு வாரமும் தொடர்ந்து நடைபெற்று வருகிறது. புலம் பெயர்ந்த தமிழர்களின் குழந்தைகள் தமிழ் எளிதாக கற்பதற்கு புத்தகங்கள் வழங்கப்பட்டன.",
+									"type": "text"
+								},
+								{
+									"key": "date_en",
+									"value": "10/24/2024",
+									"type": "text"
+								},
+								{
+									"key": "date_ta",
+									"value": "10/24/2024",
+									"type": "text"
+								},
+								{
+									"key": "gallery_images",
+									"type": "file",
+									"src": [
+										"/C:/Users/PCS/Pictures/Screenshots/Screenshot 2025-02-03 153522.png",
+										"/C:/Users/PCS/Downloads/7346134-uhd_2880_2160_25fps.mp4"
+									]
+								},
+								{
+									"key": "isDisabled",
+									"value": "false",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:5000/api/tracks/tracks/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"tracks",
+								"tracks",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/tracks/tracks/6719e5ba9efefb3036e66f95",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/tracks/tracks/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"tracks",
+								"tracks",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "http://localhost:5000/api/tracks/tracks/6719eadd70fd34a8781b2536",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5000/api/tracks/tracks/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5000",
+							"path": [
+								"api",
+								"tracks",
+								"tracks",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

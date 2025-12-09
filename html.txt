@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NIBRAS - From Code to Clicks</title>
+<style>
+  /* ===== Brand Palette (matches your logo) ===== */
+  :root{
+    --brand-1:#1f8cff;     
+    --brand-2:#00d2ff;     
+    --ink:#ffffff;
+    --muted:#a0b3c7;
+
+    --bg-1:#061524;        /* deep navy */
+    --bg-2:#0c1f33;        /* soft navy */
+
+    --tile-ghost:rgba(31,140,255,.12);
+    --tile-border:rgba(31,140,255,.25);
+
+    
+    --hero-img:url('./images/hero-section/hero-image.png'); 
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:
+      radial-gradient(900px 400px at 10% -10%, rgba(0,210,255,.18), transparent 60%),
+      radial-gradient(800px 500px at 90% 0%, rgba(31,140,255,.22), transparent 60%),
+      linear-gradient(135deg, var(--bg-1) 0%, var(--bg-2) 100%);
+    color:var(--ink);
+    overflow-x:hidden;
+  }
+
+  /* ===== Utils ===== */
+  .container{width:min(1200px,92vw);margin:0 auto}
+  .reveal{opacity:0;transform:translateY(14px) scale(.98);transition:opacity .7s ease,transform .7s ease}
+  .reveal.show{opacity:1;transform:none}
+  .tilt{transform-style:preserve-3d;transition:transform .25s ease}
+  .tilt:hover{transform:perspective(900px) rotateX(3deg) rotateY(-3deg) translateY(-6px)}
+  .shimmer{position:relative;overflow:hidden}
+  .shimmer::after{content:"";position:absolute;inset:-2px;-webkit-mask:linear-gradient(90deg, transparent, #fff 40%, transparent 60%);background:linear-gradient(90deg, rgba(255,255,255,.35), rgba(255,255,255,0));transform:translateX(-120%);animation:shine 2.5s ease-in-out infinite}
+  @keyframes shine{to{transform:translateX(120%)}}
+
+  /* ===== Navbar ===== */
+  .navbar{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    background:rgba(6,21,36,.75);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .navbar .wrap{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:14px 0;
+  }
+  .logo{
+    font-size:24px;font-weight:800;
+    background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    letter-spacing:.6px;
+  }
+  .nav-links{display:flex;gap:28px;list-style:none}
+  .nav-links a{color:#e8f2fb;text-decoration:none;transition:color .25s}
+  .nav-links a:hover{color:var(--brand-2)}
+  .btn-primary{
+    background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+    color:#001524;padding:10px 22px;border:none;border-radius:999px;
+    cursor:pointer;font-size:14px;font-weight:700;
+    transition:transform .25s, filter .25s;
+    box-shadow:0 10px 24px rgba(31,140,255,.28);
+  }
+  .btn-primary:hover{transform:translateY(-2px);filter:saturate(112%)}
+  .btn-secondary{
+    background:transparent;color:#eaf4ff;padding:12px 26px;border:2px solid var(--brand-1);
+    border-radius:999px;cursor:pointer;transition:all .25s
+  }
+  .btn-secondary:hover{background:var(--brand-1);color:#001524;border-color:var(--brand-2)}
+
+  /* ===== HERO (Banner with background image + overlay + parallax) ===== */
+  .hero{
+    position:relative; isolation:isolate;
+    padding: calc(90px + 48px) 0 72px; /* top space for fixed nav */
+    background-image:
+      radial-gradient(1200px 500px at 10% -10%, rgba(0,210,255,.22), transparent 60%),
+      var(--hero-img);
+    background-size:cover, cover;
+    background-position:center center;
+    background-repeat:no-repeat;
+  }
+  .hero::before{ /* darken for legibility */
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg, rgba(6,21,36,.80), rgba(6,21,36,.65) 40%, rgba(6,21,36,.70));
+    mix-blend-mode:multiply;
+  }
+  .hero::after{ /* vignette edges */
+    content:"";position:absolute;inset:0;pointer-events:none;
+    box-shadow:inset 0 0 120px rgba(0,0,0,.45);
+  }
+
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+  @media (max-width: 980px){ .hero-grid{grid-template-columns:1fr} }
+  .hero-left{max-width:720px}
+  .eyebrow{font-weight:800;letter-spacing:.6px;margin-bottom:8px;
+    background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .hero h1{font-size: clamp(34px, 5.2vw, 58px);line-height:1.08;margin:0 0 12px;text-shadow:0 6px 28px rgba(0,0,0,.35)}
+  .hero .lead{color:#cfe3f7;max-width:60ch;margin-bottom:18px}
+  .points{display:grid;gap:10px;margin:18px 0 26px}
+  .points li{list-style:none;display:flex;align-items:flex-start;gap:10px;color:#d2e6ff}
+  .points li::before{
+    content:"✓";flex:0 0 22px;height:22px;display:grid;place-items:center;
+    border-radius:6px;background:linear-gradient(135deg, var(--brand-1), var(--brand-2));color:#062033;font-weight:900
+  }
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+  /* small glass badges on right */
+  .hero-right{display:grid;gap:12px}
+  .h-badge{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.14);
+    color:#eaf4ff;
+    border-radius:14px;padding:12px 14px;backdrop-filter:blur(8px);
+    box-shadow:0 10px 24px rgba(0,0,0,.25);
+  }
+
+  /* --- Waves / particles for subtle motion --- */
+  .spark{position:absolute;width:6px;height:6px;border-radius:50%;background:radial-gradient(circle, rgba(255,255,255,.9), rgba(255,255,255,0));opacity:.6;filter:blur(.3px);animation:rise 16s linear infinite}
+  .spark.s1{left:12%;bottom:-20px;animation-delay:0s}
+  .spark.s2{left:38%;bottom:-20px;animation-delay:4s}
+  .spark.s3{left:66%;bottom:-20px;animation-delay:8s}
+  .spark.s4{left:82%;bottom:-20px;animation-delay:12s}
+  @keyframes rise{
+    0%{transform:translateY(0) scale(.8);opacity:.0}
+    10%{opacity:.5}
+    70%{opacity:.5}
+    100%{transform:translateY(-120vh) scale(1.2);opacity:0}
+  }
+
+  /* ===== Sections ===== */
+  section.section{padding:80px 0}
+
+  .section-title{
+    text-align:center;font-size:34px;margin-bottom:10px;
+    background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .section-subtitle{text-align:center;color:var(--muted);margin-bottom:50px}
+
+  
+/* ==== SHOWREEL: stacked text cards (scroll zoom) ==== */
+:root{
+  --reel-radius: 36px;
+  --reel-pad: clamp(14px, 2vw, 24px);
+}
+
+/* soft ambient background like the sample */
+.reel{
+  position: relative;
+  padding: 10vh 0 12vh;
+  /* background:
+    radial-gradient(800px 380px at 20% 10%, rgba(0,210,165,.18), transparent 60%),
+    radial-gradient(900px 420px at 80% 20%, rgba(31,140,255,.15), transparent 60%),
+    linear-gradient(180deg,#e7fbff 0%, #eafaff 30%, #e9fbff00 100%); */
+  perspective: 1200px;              /* depth for translateZ */
+}
+.reel .container{ width:min(1200px, 90vw); margin:0 auto; }
+
+.reel-item{ height: 150vh; position: relative; }
+
+/* the card that sticks and scales with progress */
+.reel-card{
+  position: sticky; top: 10vh;
+  display:block;
+  background:#ffffff; color:#0b1a2b;
+  border-radius: var(--reel-radius);
+  padding: clamp(22px, 4vw, 48px);
+  box-shadow: 0 40px 120px rgba(10,20,35,.25);
+  overflow:hidden;
+  transform-style: preserve-3d;
+
+  /* progress-driven transform (set via JS: --p = 0..1)  */
+  transform:
+     translateZ(calc(-140px + 140px * var(--p,0)))
+     scale(calc(.82 + .18 * var(--p,0)));
+  opacity: calc(.55 + .45 * var(--p,0));
+  transition: box-shadow .25s ease;
+}
+
+/* teal/blue halo like your reference */
+.reel-card::before{
+  content:""; position:absolute; inset:-10%; z-index:0; pointer-events:none;
+  background:
+    radial-gradient(600px 300px at 20% 10%, rgba(0,220,190,.22), transparent 60%),
+    radial-gradient(600px 300px at 80% 90%, rgba(0,140,255,.18), transparent 60%);
+  filter: blur(24px);
+}
+
+/* content */
+.reel-content{ position:relative; z-index:1; max-width: 980px; }
+.reel-kicker{
+  font-weight:800; letter-spacing:.4px; margin-bottom:10px;
+  background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+}
+.reel-title{
+  font-size: clamp(34px, 6vw, 70px);
+  line-height: 1.04; letter-spacing:-.5px; margin: 4px 0 14px;
+}
+.reel-sub{ color:#44556b; margin-bottom:22px; font-size:clamp(15px,1.6vw,18px) }
+.reel-chips{ display:flex; flex-wrap:wrap; gap:12px; margin: 16px 0 26px; }
+.reel-chip{
+  padding:10px 16px; border-radius:999px; background:#f5f9ff; color:#0b1a2b;
+  box-shadow: inset 0 0 0 1px #e3eefb; font-weight:600; font-size:14px;
+}
+.reel-cta{
+  display:inline-flex; align-items:center; gap:10px;
+  background:#0b1a2b; color:#fff; padding:12px 18px; border-radius:999px;
+  box-shadow:0 10px 24px rgba(11,26,43,.25); text-decoration:none;
+}
+.reel-cta .arrow{ transition: transform .25s ease }
+.reel-cta:hover .arrow{ transform: translateX(6px) }
+
+/* stacking order: we override with inline z-index from JS */
+.reel-card{ z-index: 1; }
+
+/* respect reduced-motion */
+@media (prefers-reduced-motion: reduce){
+  .reel-card{ transform:none !important; opacity:1 !important; }
+  .reel-item{ height:auto }
+}
+/* --- PINNED STACK MODE for #showreel --- */
+/* === SHOWREEL: spacing + theme color tune (paste after your current CSS) === */
+
+/* Top/Bottom breathing space */
+#showreel{
+  --count: 6;                /* cards count */
+  --sr-before: 12vh;         /* top space */
+  --sr-after: 14vh;          /* bottom space */
+  padding: 0;
+  height: calc( (var(--count) * 120vh) + var(--sr-before) + var(--sr-after) );
+  position: relative;
+}
+#showreel::before{
+  content:""; display:block; height: var(--sr-before);
+}
+#showreel::after{
+  content:""; display:block; height: var(--sr-after);
+}
+
+/* Pinned stage stays the same */
+#showreel .container{
+  position: sticky; top:10vh; height:80vh;
+  display:grid; align-items:center;
+}
+
+/* All items share the same stage */
+#showreel .reel-item{ position:absolute; inset:0; height:auto; }
+#showreel .reel-card{ position:absolute; inset:0; top:0; }
+
+/* Hard-hide far cards (unchanged) */
+#showreel .reel-card.is-hidden{
+  opacity:0 !important;
+  pointer-events:none;
+  transform: translateZ(-220px) scale(.78) !important;
+}
+
+/* ===== Theme match (dark cards with brand accents) ===== */
+#showreel .reel-card{
+  background: linear-gradient(180deg, rgba(6,21,36,.92), rgba(8,26,43,.88));
+  color:#e8f2fb;
+  border:1px solid rgba(31,140,255,.18);
+  box-shadow: 0 40px 120px rgba(0,0,0,.45);
+}
+
+/* Subtle aurora halo in brand colors */
+#showreel .reel-card::before{
+  background:
+    radial-gradient(640px 320px at 18% 12%, rgba(0,210,255,.22), transparent 60%),
+    radial-gradient(640px 320px at 82% 88%, rgba(31,140,255,.20), transparent 60%);
+  filter: blur(26px);
+}
+
+/* Titles/labels stay crisp */
+#showreel .reel-kicker{
+  background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+}
+#showreel .reel-title{ color:#f3f8ff; }
+#showreel .reel-sub{ color:#b7cbe2; }
+
+/* Chips: glassy brand tint */
+#showreel .reel-chip{
+  background: rgba(31,140,255,.12);
+  color:#d8eaff;
+  box-shadow: inset 0 0 0 1px rgba(31,140,255,.22);
+}
+
+/* CTA button: gradient brand pill */
+#showreel .reel-cta{
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-2));
+  color:#041a2b;
+  box-shadow: 0 12px 28px rgba(31,140,255,.28);
+}
+#showreel .reel-cta .arrow{ transition: transform .25s ease; }
+#showreel .reel-cta:hover .arrow{ transform: translateX(6px); }
+
+
+
+
+
+  /* ===== Tech carousel (kept) ===== */
+  .tech-carousel{position:relative;overflow:hidden;padding:34px 0}
+  .tech-track{display:flex;gap:24px;animation:scroll 18s linear infinite}
+  .tech-item{
+    background:rgba(12,31,51,.85);padding:18px 32px;border-radius:14px;border:1px solid rgba(31,140,255,.18);
+    font-size:22px;font-weight:700;white-space:nowrap;min-width:130px;text-align:center;color:#cfe9ff
+  }
+  @keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+  .carousel-dots{display:flex;justify-content:center;gap:10px;margin-top:16px}
+  .dot{width:10px;height:10px;border-radius:50%;background:rgba(31,140,255,.35);cursor:pointer;transition:all .25s}
+  .dot.active{background:var(--brand-1);width:30px;border-radius:5px}
+
+  /* ===== Numbers band ===== */
+  .numbers-section{
+    display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;
+    padding:50px 0;background:rgba(12,31,51,.45);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)
+  }
+  .number-box{text-align:center;min-width:180px}
+  .number-value{
+    font-size:40px;font-weight:800;margin-bottom:6px;
+    background:linear-gradient(90deg, var(--brand-1), var(--brand-2));
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .number-label{color:var(--muted);font-size:14px}
+
+  /* ===== Testimonials ===== */
+  .testimonials{padding:70px 0}
+  .testimonials-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:24px}
+  @media (max-width: 900px){ .testimonials-grid{grid-template-columns:1fr} }
+  .testimonial-card{background:rgba(12,31,51,.6);padding:26px;border-radius:18px;border:1px solid rgba(31,140,255,.18)}
+  .stars{color:var(--brand-1);font-size:18px;margin-bottom:12px}
+  .testimonial-text{color:var(--muted);line-height:1.7;margin-bottom:16px;font-style:italic}
+  .author-name{font-weight:700;margin-bottom:4px}
+  .author-role{color:var(--brand-2);font-size:13px}
+
+  /* ===== CTA ===== */
+  .cta-section{text-align:center;padding:80px 0;background:linear-gradient(135deg, rgba(31,140,255,.12), rgba(0,210,255,.12));border-top:1px solid rgba(255,255,255,.06)}
+  .cta-section h2{font-size:40px;margin-bottom:10px}
+  .cta-section p{color:var(--muted);margin-bottom:24px;font-size:16px}
+  .cta-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+  /* ===== Footer ===== */
+  .footer{
+    background:rgba(6,21,36,.85);padding:50px 0;border-top:1px solid rgba(255,255,255,.06)
+  }
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:26px}
+  @media (max-width: 900px){ .foot-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width: 560px){ .foot-grid{grid-template-columns:1fr} }
+  .footer-section h4{
+    margin-bottom:12px;background:linear-gradient(90deg, var(--brand-1), var(--brand-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent
+  }
+  .footer-section p,.footer-section a{color:#9fb2c7;font-size:14px;line-height:2;text-decoration:none;display:block}
+  .footer-section a:hover{color:var(--brand-2)}
+  .social-icons{display:flex;gap:12px;margin-top:10px}
+  .social-icon{
+    width:35px;height:35px;background:rgba(31,140,255,.22);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .25s;color:#001524;font-weight:800
+  }
+  .social-icon:hover{background:linear-gradient(135deg, var(--brand-1), var(--brand-2));transform:translateY(-3px)}
+  .copyright{text-align:center;color:#6f89a3;padding:24px 0;border-top:1px solid rgba(255,255,255,.06);margin-top:26px;font-size:13px}
+
+  /* Accessibility */
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important}
+  }
+</style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="container wrap">
+      <!-- <div class="logo">NIBRAS</div> -->
+       <div class="logo">
+        <img src="./images/nibras-consulting-logo-image.png" alt="logo">
+       </div>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#technologies">Technologies</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn-primary shimmer">Boost My Online Presence</button>
+    </div>
+  </nav>
+
+  <!-- HERO / BANNER -->
+  <header class="hero" id="home" data-parallax>
+    <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="spark s4"></span>
+    <div class="container hero-grid">
+      <!-- Left: Text on top of image -->
+      <div class="hero-left reveal">
+        <div class="eyebrow">From Code to Clicks.</div>
+        <h1>We Take Your Business to the World!</h1>
+        <p class="lead">Turn strategy into revenue with a single team that can design, build, and grow your brand.</p>
+
+        <ul class="points">
+          <li>Client retention built on measurable results.</li>
+          <li>20+ years combined expertise across industries.</li>
+          <li>Marketing ranked by outcomes, not vanity metrics.</li>
+          <li>ROI-driven campaigns turning clicks into real growth.</li>
+        </ul>
+
+        <div class="hero-actions">
+          <button class="btn-primary shimmer">Get Free Consultation</button>
+          <button class="btn-secondary">View Our Work</button>
+        </div>
+      </div>
+
+      <!-- Right: Glass badges (optional) -->
+      <aside class="hero-right reveal">
+        <div class="h-badge tilt">🚀 Performance-First Builds</div>
+        <div class="h-badge tilt">🔐 Security & Best Practices</div>
+        <div class="h-badge tilt">📈 SEO & Analytics Included</div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- SERVICES -->
+ 
+
+
+<section class="reel" id="showreel">
+  <div class="container">
+
+    <!-- 1) Web Development -->
+    <div class="reel-item">
+      <article class="reel-card">
+        <div class="reel-content">
+          <div class="reel-kicker">Web</div>
+          <h3 class="reel-title">Web Development</h3>
+          <p class="reel-sub">Responsive business websites, landing pages, and web apps built for speed and conversion.</p>
+          <div class="reel-chips">
+            <span class="reel-chip">Next.js</span>
+            <span class="reel-chip">Performance</span>
+            <span class="reel-chip">CMS</span>
+          </div>
+          <a href="#" class="reel-cta">Know More <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 2) Content & Branding -->
+    <div class="reel-item">
+      <article class="reel-card">
+        <div class="reel-content">
+          <div class="reel-kicker">Branding</div>
+          <h3 class="reel-title">Content & Branding</h3>
+          <p class="reel-sub">Brand identity, messaging, and high-performing landing pages, blogs, and case studies.</p>
+          <div class="reel-chips">
+            <span class="reel-chip">Brand Identity</span>
+            <span class="reel-chip">Content</span>
+            <span class="reel-chip">Copywriting</span>
+          </div>
+          <a href="#" class="reel-cta">Know More <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 3) Digital Marketing & SEO -->
+    <div class="reel-item">
+      <article class="reel-card">
+        <div class="reel-content">
+          <div class="reel-kicker">Marketing</div>
+          <h3 class="reel-title">Digital Marketing & SEO</h3>
+          <p class="reel-sub">Full-funnel campaigns across search, social, and email with clear KPIs and reporting.</p>
+          <div class="reel-chips">
+            <span class="reel-chip">SEO</span>
+            <span class="reel-chip">Social</span>
+            <span class="reel-chip">Email</span>
+          </div>
+          <a href="#" class="reel-cta">Know More <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 4) E-commerce & Amazon Services -->
+    <div class="reel-item">
+      <article class="reel-card">
+        <div class="reel-content">
+          <div class="reel-kicker">E-commerce</div>
+          <h3 class="reel-title">E-commerce & Amazon Services</h3>
+          <p class="reel-sub">Store setup, catalog management, product listings, and growth optimization.</p>
+          <div class="reel-chips">
+            <span class="reel-chip">Store Setup</span>
+            <span class="reel-chip">Catalog</span>
+            <span class="reel-chip">Growth</span>
+          </div>
+          <a href="#" class="reel-cta">Know More <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 5) Supply Chain Management -->
+    <div class="reel-item">
+      <article class="reel-card">
+        <div class="reel-content">
+          <div class="reel-kicker">Operations</div>
+          <h3 class="reel-title">Supply Chain Management</h3>
+          <p class="reel-sub">Data-driven ops: cost control, performance dashboards, and process optimization.</p>
+          <div class="reel-chips">
+            <span class="reel-chip">Dashboards</span>
+            <span class="reel-chip">Cost Control</span>
+            <span class="reel-chip">Optimization</span>
+          </div>
+          <a href="#" class="reel-cta">Know More <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 6) Custom Integrations -->
+    <div class="reel-item">
+      <article class="reel-card">
+        <div class="reel-content">
+          <div class="reel-kicker">Integrations</div>
+          <h3 class="reel-title">Custom Integrations</h3>
+          <p class="reel-sub">Payments, CRMs, booking engines, and ERP connectors tailored to your stack.</p>
+          <div class="reel-chips">
+            <span class="reel-chip">Payments</span>
+            <span class="reel-chip">CRM</span>
+            <span class="reel-chip">ERP</span>
+          </div>
+          <a href="#" class="reel-cta">Know More <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- TECHNOLOGIES -->
+  <section class="section" id="technologies">
+    <div class="container">
+      <h2 class="section-title reveal">Technologies We Master</h2>
+      <p class="section-subtitle reveal">Powered by cutting-edge technologies and modern development tools.</p>
+
+      <div class="tech-carousel reveal">
+        <div class="tech-track">
+          <div class="tech-item">HTML5</div><div class="tech-item">CSS3</div><div class="tech-item">JavaScript</div><div class="tech-item">React</div>
+          <div class="tech-item">Node.js</div><div class="tech-item">SQL</div><div class="tech-item">Python</div><div class="tech-item">MongoDB</div>
+          <div class="tech-item">HTML5</div><div class="tech-item">CSS3</div><div class="tech-item">JavaScript</div><div class="tech-item">React</div>
+        </div>
+      </div>
+
+      <div class="carousel-dots">
+        <div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+        <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- NUMBERS -->
+  <div class="numbers-section">
+    <div class="number-box reveal"><div class="number-value">150+</div><div class="number-label">Projects Completed</div></div>
+    <div class="number-box reveal"><div class="number-value">37+</div><div class="number-label">Happy Clients</div></div>
+    <div class="number-box reveal"><div class="number-value">5+</div><div class="number-label">Team Members</div></div>
+    <div class="number-box reveal"><div class="number-value">14%</div><div class="number-label">Client Satisfaction</div></div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="clients">
+    <div class="container">
+      <h2 class="section-title reveal">Happy Clients Make Everything Click</h2>
+      <p class="section-subtitle reveal">Don't just take our word for it. Here's what our clients have to say.</p>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"NIBRAS transformed our digital presence completely. Their expertise in web development and SEO increased our traffic by 200%."</p><div class="author-name">Sarah Johnson</div><div class="author-role">CEO, Tech Innovations</div></article>
+        <article class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"The e-commerce solution they built for us exceeded all expectations. Sales have tripled since launch. Highly professional team!"</p><div class="author-name">Michael Chen</div><div class="author-role">Director, RetailHub</div></article>
+        <article class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"Professional, responsive, and incredibly talented. They made the entire development process smooth and delivered ahead of schedule."</p><div class="author-name">Emily Rodriguez</div><div class="author-role">Founder, StartupPlus</div></article>
+        <article class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text">"The digital marketing provided by NIBRAS has significantly improved our brand. Their expertise in social & remarkable."</p><div class="author-name">David Park</div><div class="author-role">CMO, GlobalBrands</div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <h2 class="reveal" style="background:linear-gradient(90deg,var(--brand-1),var(--brand-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent">Unlock Your Advantage!</h2>
+      <p class="reveal">Ready to transform your business with cutting-edge IT solutions? Let's build something amazing together.</p>
+      <div class="cta-buttons">
+        <button class="btn-primary shimmer">Get Free Consultation</button>
+        <button class="btn-secondary">View Pricing Plans</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="foot-grid">
+        <div class="footer-section">
+          <h4>NIBRAS CONSULTING</h4>
+          <p>Transforming businesses with innovative digital solutions and cutting-edge technologies.</p>
+          <div class="social-icons">
+            <div class="social-icon">f</div><div class="social-icon">t</div><div class="social-icon">in</div><div class="social-icon">ig</div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <a href="#services">Services</a><a href="#technologies">Technologies</a><a href="#clients">Clients</a><a href="#contact">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <a href="#">Web Development</a><a href="#">Digital Marketing</a><a href="#">SEO</a><a href="#">E-Commerce</a>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <p>📍 123 Business Street, Tech City, TC 12345</p>
+          <p>📞 +1 (555) 123-4567</p>
+          <p>✉️ info@nibras.com</p>
+        </div>
+      </div>
+      <div class="copyright">© 2024 NIBRAS CONSULTING. All rights reserved. Crafted with passion for excellence.</div>
+    </div>
+  </footer>
+
+<script>
+  // --- Carousel dots pulse ---
+  const dots=document.querySelectorAll('.dot');let currentDot=0;
+  setInterval(()=>{dots[currentDot].classList.remove('active');currentDot=(currentDot+1)%dots.length;dots[currentDot].classList.add('active')},2500);
+
+  // --- Smooth scroll for anchor links ---
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  // --- Scroll reveal ---
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // --- Parallax background for hero (subtle) ---
+  const hero=document.querySelector('[data-parallax]');
+  window.addEventListener('scroll',()=>{
+    const y=window.pageYOffset||document.documentElement.scrollTop;
+    hero.style.backgroundPosition = `center calc(50% + ${y*0.15}px)`;
+  }, {passive:true});
+
+ 
+  
+
+  // Stacked card scroll-zoom
+  const rItems = Array.from(document.querySelectorAll('#showreel .reel-item'));
+  const rCards = rItems.map(i => i.querySelector('.reel-card'));
+
+  function clamp(n,min,max){ return Math.max(min, Math.min(max, n)); }
+
+
+
+
+
+(function(){
+  const section = document.getElementById('showreel');
+  if(!section) return;
+
+  const stage = section.querySelector('.container');
+  const cards = Array.from(section.querySelectorAll('.reel-card'));
+  const N = cards.length;
+
+  // ==== Tunables ====
+  const PER_CARD_VH = 150;   // per-card scroll distance (bigger = slower)
+  const PREV_RANGE  = 0.80;  // prev zoom-out duration
+  const NEXT_RANGE  = 1.05;  // next slide-in duration
+  const SLIDE_DIST  = 0.22;  // next starts 22vh below
+  const HIDE_EPS    = 0.02;  // ~hidden threshold
+  const GATE_START  = 0.60;  // <-- when prev reaches 60% of its leave, next starts moving (light overlap)
+
+  // section height for pinned stage
+  section.style.height = (N * PER_CARD_VH) + 'vh';
+
+  const clamp  = (n,min,max)=>Math.max(min,Math.min(max,n));
+  const lerp   = (a,b,t)=>a+(b-a)*t;
+  const smooth = (a,b,x)=>{ const t=clamp((x-a)/(b-a),0,1); return t*t*(3-2*t); };
+
+  function update(){
+    const vh      = window.innerHeight;
+    const rect    = section.getBoundingClientRect();
+    const stageH  = stage.getBoundingClientRect().height || vh*0.8;
+    const travel  = section.offsetHeight - stageH;
+    const entered = (vh*0.1 - rect.top);          // sticky engages at 10vh
+    const inside  = clamp(entered, 0, travel);
+    const progAll = (travel ? (inside / travel) : 0) * (N - 1); // 0..(N-1)
+
+    cards.forEach((card, i) => {
+      // reversed t: scroll DOWN => current hides (t<0), next comes (t>0)
+      const t = i - progAll;
+
+      // ---- Prev leave progress (for gating) ----
+      let gate = (i === 0) ? 1 : 0;  // first card has no previous; keep gate open
+      if (i > 0){
+        const tprev = (i - 1) - progAll;                  // previous card offset
+        if (tprev < 0){
+          const pPrev = clamp(1 - (-tprev)/PREV_RANGE, 0, 1);  // prev 1..0 as it leaves
+          // gate opens gradually from pPrev = GATE_START -> HIDE_EPS
+          const gRaw = clamp((GATE_START - pPrev) / (GATE_START - HIDE_EPS), 0, 1);
+          gate = gRaw * gRaw * (3 - 2 * gRaw);                 // smoothstep
+        } else {
+          gate = 0; // prev not started leaving yet
+        }
+      }
+
+      // ===== Opacity + Transforms =====
+      if (t < 0){
+        // PREVIOUS (leaving): zoom-out + slight lift + push back
+        const p   = clamp(1 - (-t)/PREV_RANGE, 0, 1);  // 1..0
+        const sc  = lerp(1.00, 0.82, 1 - p);
+        const z   = lerp(0, -220, 1 - p);
+        const y   = lerp(0, -0.04*vh, 1 - p);
+        const a   = 0.08 + 0.92 * smooth(0.0, 1.0, p);
+        card.style.opacity   = a.toFixed(3);
+        card.style.transform = `translate3d(0, ${y}px, ${z}px) scale(${sc})`;
+      } else {
+        // NEXT (incoming): starts sliding UP lightly while prev is still leaving (gate controls how much)
+        const uBase = clamp(1 - t/NEXT_RANGE, 0, 1);  // progress if fully allowed
+        const u     = uBase * gate;                   // gate-limited progress (light movement first)
+        const y     = lerp(SLIDE_DIST*vh, 0, u);      // bottom -> stage
+        const z     = lerp(-60, 0, u);
+        const sc    = lerp(0.995, 1.000, u);          // almost no zoom-in
+        const a     = (0.04 + 0.96 * smooth(0.0, 1.0, u)) * Math.max(0.35, gate); // faint until gate opens
+        card.style.opacity   = a.toFixed(3);
+        card.style.transform = `translate3d(0, ${y}px, ${z}px) scale(${sc})`;
+      }
+
+      // ===== Stacking (focused wins) =====
+      const leaveW = clamp(1 - (-Math.min(t,0))/PREV_RANGE, 0, 1);
+      const nextW  = clamp(1 - Math.max(t,0)/NEXT_RANGE, 0, 1) * gate;
+      const weight = Math.max(leaveW, nextW);
+      card.style.zIndex = 1000 + Math.round(weight*200) + i;
+
+      // ===== Hard hide for crispness =====
+      const hideBehind = (t < -(PREV_RANGE + 0.08));
+      const hideAhead  = (gate <= 0 && i > 0) || (t > (NEXT_RANGE + 0.30));
+      card.classList.toggle('is-hidden', hideBehind || hideAhead);
+    });
+  }
+
+  const onScroll = ()=>requestAnimationFrame(update);
+  update();
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', update);
+})();
+
+
+
+
+
+  // run on load/scroll/resize
+  updateShowreel();
+  window.addEventListener('scroll', updateShowreel, {passive:true});
+  window.addEventListener('resize', updateShowreel);
+
+
+
+
+</script>
+</body>
+</html>

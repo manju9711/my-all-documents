@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AJAX Example</title>
+</head>
+<body>
+
+<h2>AJAX Example in Tamil</h2>
+
+<button onclick="loadData()">Data Load</button>
+
+<div id="result"></div>
+
+<script>
+function loadData() {
+  // XMLHttpRequest object create பண்ணுக
+  var xhttp = new XMLHttpRequest();
+
+  // response ready ஆகும்போது callback function run ஆகும்
+  xhttp.onreadystatechange = function() {
+    if (this.readyState == 4 && this.status == 200) {
+      // server-இருந்து வந்த data-ஐ webpageல் காட்டுதல்
+      document.getElementById("result").innerHTML = this.responseText;
+    }
+  };
+
+  // GET request server-க்கு அனுப்பு (example file: data.txt)
+  xhttp.open("GET", "data.txt", true);
+
+  // request அனுப்பு
+  xhttp.send();
+}
+</script>
+
+</body>
+</html>
